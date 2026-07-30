@@ -1,33 +1,179 @@
-body {
-  background-color: #c2dcff
-  ;
-}
-.button {
-  background-color: white;
-  border: none;
-  color: black;
-  padding: 15px 32px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 16px;
-  cursor: pointer;
-
-  margin: auto;
-  width: 100%;
-  border: 5px solid white;
-  padding: 10px;
+body{
+    background-color:#c2dcff;
+    text-align:center;
+    font-family:Arial;
 }
 
-.bubble 2 {
-  background-color: white;
-  border: none;
-  color: black;
-  padding: 15px 32px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 16px;
-  cursor: pointer;
+.title{
+    background-color:white;
+    width:500px;
+    margin:auto;
+    padding:15px;
+    border-radius:20px;
+
 }
-.bubble2 {background-color: #F8F8FF;} /* white */
+
+.menu{
+    margin-top:20px;
+}
+
+.button{
+    background-color:white;
+    color:black;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:20px;
+    margin:10px;
+    display:inline-block;
+
+}
+
+.footer{
+    position:absolute;
+    bottom:10px;
+    left:700px;
+    background-color:white;
+    width:500px;
+    margin:auto;
+    padding:15px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.Blueman{
+  width:250px;
+  length:250px;
+  position:absolute;
+  left:300px;
+  padding:10px;
+  background-color:#303f54;
+}
+.homep1{
+  position:absolute;
+  left:580px;
+  right:500px;
+  bottom:580px;
+  background-color:white;
+  padding:10px;
+  border-radius:25px;
+
+}
+
+.rat{
+  width:250px;
+  length:250px;
+  position:absolute;
+  left:300px;
+  bottom:150px;
+  padding:10px;
+  background-color:#303f54;
+}
+.homep2{
+  position:absolute;
+  left:580px;
+  right:500px;
+  bottom:220px;
+  background-color:white;
+  padding:10px;
+  border-radius:25px;
+
+}
+
+.inspection{
+  width:440px;
+  length:440px;
+  position:absolute;
+  left:400px;
+  right:1000px;
+  bottom:506px;
+  padding:5px;
+  background-color:#303f54;
+}
+
+
+.inspection2{
+  width:360px;
+  length:400px;
+  position:absolute;
+  left:1100px;
+  right:800px;
+  bottom:510px;
+  padding:5px;
+  background-color:#303f54;
+}
+
+.about{
+    position:absolute;
+    bottom:450px;
+    left:550px;
+    background-color:white;
+    width:800px;
+    margin:auto;
+    padding:15px;
+    border-radius:20px;
+    font-weight:bold;
+}
+.abouttext{
+  position:absolute;
+  left:300px;
+  right:300px;
+  bottom:135px;
+  background-color:white;
+  padding-left:30px;
+  padding-right:30px;
+  padding-top:15px;
+  padding-bottom:15px;
+  border-radius:25px;
+
+}
+
+
+
+.Whiteman{
+  width:600px;
+  length:600px;
+  position:absolute;
+  left:100px;
+  bottom:250px;
+  padding:10px;
+  background-color:#303f54;
+}
+
+.Services{
+  position:absolute;
+  left:1100px;
+  right:300px;
+  bottom:270px;
+  background-color:white;
+  padding-left:50px;
+  padding-right:50px;
+  padding-top:15px;
+  padding-bottom:15px;
+  border-radius:25px;
+
+}
+
+
+
+.Pestsign{
+  width:500px;
+  length:500px;
+  position:absolute;
+  right:300px;
+  bottom:200px;
+  padding:10px;
+  background-color:#303f54;
+}
+
+.contactinfo{
+  position:absolute;
+  left:500px;
+  right:1100px;
+  bottom:150px;
+  background-color:white;
+  padding-left:50px;
+  padding-right:50px;
+  padding-top:15px;
+  padding-bottom:15px;
+  border-radius:25px;
+}
